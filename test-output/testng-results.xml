@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-03-04T15:46:19 IST" name="Default suite" finished-at="2026-03-04T15:46:26 IST" duration-ms="7556">
+    <groups>
+    </groups>
+    <test started-at="2026-03-04T15:46:19 IST" name="Default test" finished-at="2026-03-04T15:46:26 IST" duration-ms="7556">
+      <class name="tests.LoginTest">
+        <test-method is-config="true" signature="setupReport()[pri:0, instance:tests.LoginTest@544fa968]" started-at="2026-03-04T15:46:19 IST" name="setupReport" finished-at="2026-03-04T15:46:19 IST" duration-ms="326" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setupReport -->
+        <test-method is-config="true" signature="open()[pri:0, instance:tests.LoginTest@544fa968]" started-at="2026-03-04T15:46:19 IST" name="open" finished-at="2026-03-04T15:46:23 IST" duration-ms="4160" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- open -->
+        <test-method signature="login()[pri:0, instance:tests.LoginTest@544fa968]" started-at="2026-03-04T15:46:23 IST" name="login" finished-at="2026-03-04T15:46:26 IST" duration-ms="3083" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- login -->
+        <test-method is-config="true" signature="close()[pri:0, instance:tests.LoginTest@544fa968]" started-at="2026-03-04T15:46:26 IST" name="close" finished-at="2026-03-04T15:46:26 IST" duration-ms="277" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- close -->
+        <test-method is-config="true" signature="tearDownReport()[pri:0, instance:tests.LoginTest@544fa968]" started-at="2026-03-04T15:46:26 IST" name="tearDownReport" finished-at="2026-03-04T15:46:27 IST" duration-ms="289" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDownReport -->
+      </class> <!-- tests.LoginTest -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
